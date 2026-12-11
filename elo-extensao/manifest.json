@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Elo",
+  "version": "0.1.0",
+  "description": "Assistente de ajuda para usuários do Tasy",
+  "content_scripts": [
+    {
+      "matches": ["http://localhost/*"],
+      "js": ["elo.js"]
+    }
+  ]
+}
